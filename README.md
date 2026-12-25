@@ -1,7 +1,9 @@
 # Matrix — Downloads
 
-> **Strategic Personal Professional System** — an all-in-one desktop app for developers to
-> organize ideas, projects, planning, roadmaps, tasks, passwords, and development metrics.
+> A free desktop app for developers: what is pending in each project, encrypted passwords,
+> documentation and system cleanup.
+
+**Website:** [matrix-app.stackbp.es](https://matrix-app.stackbp.es)
 
 This repository hosts the **downloadable installers** for Matrix Desktop.
 The application source code lives in a separate private repository — only release binaries
@@ -18,7 +20,7 @@ Get the latest version from the **[Releases](https://github.com/bpstack/matrix-r
 | 🪟 **Windows**           | `Matrix-*.Setup.exe` | Double-click to install. SmartScreen may warn _"unknown publisher"_ — click **More info → Run anyway**. |
 | 🐧 **Linux** (Debian/Ubuntu) | `matrix_*.deb`   | `sudo dpkg -i matrix_*.deb`, then launch **Matrix** from your app menu or run `matrix`.                 |
 
-> 🍎 macOS is not packaged yet — planned for a future release.
+> 🍎 There is no macOS version.
 
 ### ⚠️ About the Windows SmartScreen warning
 
@@ -29,30 +31,33 @@ notice. This is expected and does not mean the app is unsafe. To proceed: **More
 
 ## ✨ What is Matrix?
 
-A local-first desktop app (Electron) that brings together everything a developer juggles:
+- 📁 **Projects** — what each repository has uncommitted or unpushed, read from git, plus its roadmap
+  phases and open tasks. Each computer shows only the projects it has.
+- 🔐 **Passwords** — a local vault behind a master password, with import from other managers and an
+  encrypted Excel export.
+- 📝 **Documentation** — Markdown notes in folders, with search.
+- 🖥️ **System** — finds what takes up space on your development machine. What you remove goes to a
+  quarantine, and you can restore it until you empty it.
 
-- 💡 **Ideas** — capture, score, and promote ideas into actionable items
-- 📁 **Projects** — track multiple projects with real progress metrics (lines of code, deps, git status)
-- 📋 **Planning** — Mission → Objectives → Plans → Tasks hierarchy with automatic progress roll-up
-- ✅ **Tasks** — Kanban board + list views
-- 🔐 **Passwords** — local vault encrypted with AES-256-GCM, master-password protected
-- 📝 **Docs** — nested markdown documentation
-- 📊 **Overview** — your data, progress burn-up, system summary, and apps and databases in production at a glance
-- 🖥️ **System** — clean up your dev machine safely (anything removed goes to a restorable quarantine), find duplicates, and see your installed runtimes and global packages
+No account and no Matrix server. It works offline. It goes online only for specific things: checking a
+remote when you ask, looking for updates, checking dependencies and your services, and developer news.
 
-Everything runs **offline** and stays **on your machine** — no account, no cloud required.
+> Ideas, tasks and planning were removed in v2.0.0.
 
 ---
 
 ## 🔒 Privacy
 
-Matrix is local-first. Your data lives in a local SQLite database on your computer; the
-password vault is encrypted with AES-256-GCM. Nothing is sent to any server.
+Your data lives in a SQLite database on your computer. Passwords and their notes are encrypted with
+AES-256-GCM; account names, domains, usernames, documents and projects are not.
+
+To use several computers, Matrix can copy its database to a folder that your own cloud client syncs.
+It is optional, and it only runs when you ask.
 
 ---
 
 ## 📦 Releases
 
-Each release includes the Windows installer (`.exe` + `.nupkg` + `RELEASES` for future
-auto-updates) and the Linux `.deb`. See the
+Each release includes the Windows installer (`.exe`), the files Windows needs to update from the app
+(`.nupkg` and `RELEASES`), and the Linux `.deb`. Matrix tells you when there is a new version. See the
 [Releases page](https://github.com/bpstack/matrix-releases/releases) for version history.
